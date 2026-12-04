@@ -84,3 +84,14 @@ release/
 *.tmp
 *.bak
 local.properties
+
+# Local-only development records
+AGENT_CHECKPOINT*.md
+AGENT-CHECKPOINT*.md
+CODEX_TASK.md
+WORKLOG.md
+EXEC_PLAN.md
+/NEXT-STAGE-AUDIT.md
+/UI-VALIDATION.md
+/docs/codex/
+/docs/validation/

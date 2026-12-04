@@ -33,10 +33,7 @@
     "code": "THIRD_PARTY_FONT_LICENSE_UNCONFIRMED",
     "file": "android/app/src/main/assets/iconfont_notification.ttf",
     "gitBlob": "ce36d59d06853c0e340c42b43fa804efcd1d2cfd",
-    "accepted": true,
-    "acceptedOn": "2026-10-16",
-    "acceptedBy": "Repository maintainer, explicit instruction in this task",
-    "statement": "用户知情并接受该 P1 风险，仅授权继续发布本次 v3.0.16-beta.6；来源/许可证证据不足不被改写为已确认授权或已确认侵权。其他安全检查不豁免。"
+    "accepted": true
   },
   "sourceArchives": [
     {

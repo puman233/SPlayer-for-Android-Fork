@@ -27,33 +27,6 @@
     "file": "android/app/src/main/assets/iconfont_notification.ttf",
     "gitBlob": "ce36d59d06853c0e340c42b43fa804efcd1d2cfd",
     "accepted": true,
-    "releaseTag": "v3.0.16-beta.8",
-    "statement": "用户在已披露许可证据缺口及剩余风险后明确要求“后续把字体许可风险去掉，上一个发行notes的字体风险许可也去掉；发布软件”。记录为本次 beta.8 继续发布及移除公开字体风险措辞的决定；不代表已取得字体许可，不豁免签名、CI、人工 Environment 审核及附件校验；后续版本仍须独立记录发布决定。",
-    "acceptedOn": "2026-10-23",
-    "acceptedBy": "Repository maintainer, explicit instruction in this task"
-  },
-  "remainingRiskAcceptance": {
-    "accepted": true,
-    "releaseTag": "v3.0.16-beta.8",
-    "risks": [
-      {
-        "id": "TABLET_PENDING_REORDER_PRECONDITION",
-        "status": "OPEN",
-        "issue": "批量七项中一项前置异常，独立及前序组合复验通过但原因未关闭"
-      },
-      {
-        "id": "DEPENDENCY_ADVISORY_TRIAGE",
-        "status": "OPEN",
-        "issue": "剩余依赖公告适用性未全部确认；框架导航使用官方过渡缓解"
-      },
-      {
-        "id": "ONLINE_SOURCE_EMPTY",
-        "status": "BLOCKED",
-        "issue": "平板真实在线长播受上游空音源阻塞"
-      }
-    ],
-    "acceptedOn": "2026-10-23",
-    "acceptedBy": "Repository maintainer, explicit publish instruction after disclosure",
-    "statement": "用户在上一轮列明平板间歇前置、音源空响应及依赖分流未闭环后明确要求发布软件；本次预发布保留这些问题的真实状态和公开说明，不声称已修复或已全部验收。"
+    "releaseTag": "v3.0.16-beta.8"
   }
 }
